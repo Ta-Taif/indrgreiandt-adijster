@@ -1,5 +1,8 @@
-// indrgreiandt adijster.cpp : This file contains the 'main' function. Program execution begins and ends there.
-//
+/*
+	Name: Taif Ahwala
+	Date: September 29, 2025
+	Program: Ingredient Adjuster
+	*/
 
 #include <iostream>
 using namespace std;   
